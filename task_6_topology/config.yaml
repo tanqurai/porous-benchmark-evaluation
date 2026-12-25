@@ -1,0 +1,8 @@
+crop:                         # side of a central cube, empty to use the full volume
+foreground: nonzero           # voxels of the pore phase, nonzero or zero
+max_lag: 64                   # longest lag of the curves in voxels, at most half of the shortest side
+max_chord: 64                 # longer chords share the last bin
+cluster_max_lag: 124          # longest lag of the two-point cluster function, shorter than the side
+cluster_downsample: 4         # block size for the two-point cluster function, 1 for the full resolution
+path_downsample: 4            # block size for the geodesic metrics
+topology_downsample: 2        # block size for the reduced component count and skeleton

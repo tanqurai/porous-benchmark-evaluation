@@ -1,0 +1,4 @@
+crop:                         # side of a central cube, empty to use the full volume
+phases: {pore: 0, active: 1, cbd: 2}    # label of each phase in the input files
+max_lag: 32                   # longest lag of the curves in voxels, at most half of the shortest side
+local_windows: [8, 16]        # block sizes for the local active fraction

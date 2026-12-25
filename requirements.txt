@@ -1,0 +1,8 @@
+# Python 3.11 or 3.12
+numpy>=2.0,<2.4            # upper limits keep the optional packages working
+scipy>=1.15
+scikit-image>=0.25,<0.27
+pandas>=2.3
+pillow
+tifffile
+pyyaml

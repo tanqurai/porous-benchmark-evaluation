@@ -1,0 +1,6 @@
+crop:                         # side of a central cube, empty to use the full volume
+phases: {pore: 0, active: 1, cbd: 2}    # label of each phase in the input files
+max_lag: 64                   # longest lag of the curves in voxels, at most half of the shortest side
+max_chord: 64                 # longer chords share the last bin
+local_windows: [16, 32, 64]   # block sizes for the local entropy, only sizes that fit in the volume are used
+small_component: 10           # largest size in voxels of a small component

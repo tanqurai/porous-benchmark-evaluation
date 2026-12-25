@@ -1,0 +1,3 @@
+threshold: 128                # the foreground is grey level >= threshold
+local_window: 32              # block size for the local fraction
+max_lag: 256                  # longest lag of the radial curves, at most half of the shortest side

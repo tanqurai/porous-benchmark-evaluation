@@ -1,0 +1,12 @@
+crop:                         # side of a central cube, empty to use the full volume
+foreground: zero              # voxels of the pore phase, nonzero or zero
+max_lag: 256                  # longest lag of the curves in voxels, at most half of the shortest side
+local_windows: [32, 64, 128, 256]    # block sizes for the local porosity, only sizes smaller than the volume are used
+cluster_method: sampled       # two-point cluster function, exact or sampled
+cluster_boundary: periodic    # opposite faces of the sampled method, finite or periodic, exact needs finite
+cluster_probes: 8             # random sign patterns of the sampled method
+cluster_seed: 4703            # seed of the sampled method
+network_boundary: surface_pores    # inlet and outlet of the network flow, boundary_pores or surface_pores
+thickness_step: 0.03          # relative step between the sphere radii of the local thickness
+persistence_size: 64          # approximate side of the reduced volume for loop persistence
+correlation_min_samples: 20   # samples with both values needed for a correlation between two descriptors

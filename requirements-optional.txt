@@ -1,0 +1,4 @@
+-r requirements.txt
+porespy==3.0.2             # finite-difference transport and pore networks
+openpnm==3.6.6             # solver used by PoreSpy for transport
+gudhi==3.13.0              # persistent homology

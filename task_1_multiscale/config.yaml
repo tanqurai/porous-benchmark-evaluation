@@ -1,0 +1,6 @@
+crop:                         # side of a central cube, empty to use the full volume
+foreground: nonzero           # voxels of the pore phase, nonzero or zero
+max_lag: 64                   # longest lag of the curves in voxels, at most half of the shortest side
+max_chord: 128                # longer chords share the last bin
+max_radius: 32                # largest radius of the pore-size function
+network_boundary: boundary_pores    # inlet and outlet of the network flow, boundary_pores or surface_pores

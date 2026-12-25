@@ -1,0 +1,6 @@
+crop:                         # side of a central cube, empty to use the full volume
+foreground: nonzero           # voxels of the evaluated phase, nonzero or zero
+max_lag: 50                   # longest lag of the curves in voxels, at most half of the shortest side
+cluster_downsample: 2         # block size for the two-point cluster function, 1 for the full resolution
+gradient_sigma: 1.0           # Gaussian smoothing before the gradient tensor
+gradient_percentile: 70       # only stronger gradients are used
