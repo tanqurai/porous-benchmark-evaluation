@@ -97,7 +97,7 @@ Use `--skip-optional` to calculate the other metrics without these packages.
 
 ## Citation
 
-If you use this code, please cite the associated paper: *Benchmarking generative models for physically valid porous material microstructures*.
+If you use this code, please cite the associated paper: *Benchmarking generative models for porous microstructure reconstruction using physical fidelity metrics*.
 
 ## License
 
